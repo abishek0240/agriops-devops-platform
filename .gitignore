@@ -8,3 +8,14 @@ node_modules/
 dist/
 .pytest_cache/
 .coverage
+
+# Terraform generated files and state
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Local kubeconfig
+.kube/
